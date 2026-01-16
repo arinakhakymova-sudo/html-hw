@@ -12,6 +12,10 @@ a {
     text-decoration: none;
 }
 
+a:hover {
+    text-decoration: underline;
+}
+
 ul {
     list-style: none;
 }
@@ -19,15 +23,40 @@ ul {
 button {
     border: none;
     background-color: transparent;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-5px);
 }
 
 .main {
     background: #fff;
 }
 
+.container {
+    height: 100%;
+    width: 100%;
+    max-width: 1170px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
 .header {
     background-color: #0a61f7;;
     padding: 14px 0;
+}
+
+.header-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+    gap: 24px;
 }
 
 .menu-link {
@@ -37,6 +66,31 @@ button {
     letter-spacing: 0.12em;
     text-transform: uppercase;
     color: #fff;
+}
+
+.container-main {
+    height: 100%;
+    width: 100%;
+    max-width: 1170px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid red;
+}
+
+.main-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 800px;
+}
+
+.main-img {
+    align-self: flex-end;
+}
+
+.main .text {
+    margin-bottom: 40px;
+    max-width: 380px;
 }
 
 .main.title {
@@ -67,6 +121,21 @@ button {
     width: 152px;
     height: 50px;
     background: #0a61f7;
+}
+
+.container-rates {
+    height: 100%;
+    width: 100%;
+    max-width: 1170px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid red;
+}
+
+.rates-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .rates-section {
@@ -144,6 +213,20 @@ padding: 8px 0;
     color: #fff;
 }
 
+.container-account {
+    height: 100%;
+    width: 100%;
+    max-width: 1170px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid red;
+}
+
+.account-wrapper {
+    display: flex;
+    justify-content: space-between;
+}
+
 .create-account-section {
     padding: 100px 0;
 }
@@ -219,9 +302,26 @@ textarea {
     margin-bottom: 20px;
 }
 
-form.button {
+.r-button {
     width: 100%;
     margin-bottom: 100px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.4;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-align: center;
+    color: #fff;
+    background-color: #0a61f7;
+    transition: 0.2s;
+}
+
+input[type=radio], input[type=checkbox], input[type=date], select {
+    cursor: pointer;
+}
+
+input[type=submit]:hover {
+    transform: translateY(-5px);
 }
 
 select {
