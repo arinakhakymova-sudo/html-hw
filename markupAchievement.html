@@ -17,7 +17,6 @@
         <div class="header-wrapper">
             <a href="" class="logo">
             <img class="logo-img" src="assets.hw/Logo.svg" alt="Logo"> </a>
-        <div>
             <ul class="menu">
                 <li class="menu-item">
                     <a href="" class="menu-link">Main</a> 
@@ -29,7 +28,7 @@
                     <a href="" class="menu-link">Create Account</a> 
                 </li>
             </ul>
-        </div>
+            <img class="menu-icon" src="./assets.hw/Icon/menu-burger.svg" alt="menu-icon">
         </div>
         </div>
         </header>
@@ -55,7 +54,8 @@
                     <h2 class="title">Rates</h2>
         <p class="text">Failure will never overtake me if my determination to succeed is strong enough.</p>
         
-        <table class="table">
+        <div class="table-wrapper">
+            <table class="table">
             <tr>
                 <th class="table-subtitle gray">Features</th>
                 <th class="table-title">Standart</th>
@@ -90,12 +90,13 @@
                 </th>
             </tr>
         </table>
+        </div>
                 </div>
         </div>
     </section>
     
     <section class="create-your-account">
-        <div class="container-account">
+        <div class="container">
             <div class="account-wrapper">
                     <div class="account-info-wrapper">
         <h2 class="title">Create your free account</h2>
@@ -114,10 +115,11 @@
         </ul>
         </div>
 
-        <div>
         <form>
         <input type="text" name="fullName" placeholder="Full Name">
-        <input type="email" name="Email" placeholder="Email">
+
+        <div class="fields-wrapper">
+            <input type="email" name="Email" placeholder="Email">
         <input type="password" name="Password" placeholder="Password">
         <input type="date" id="date" name="date">
 
@@ -128,8 +130,9 @@
             <option>Canada</option>
             <option>Australia</option>
         </select>
+        </div>
 
-        <div class="f-b">
+        <div class="stack">
         <label for="frontend">
             <input type="radio" name="stack" id="frontend" checked>
             Frontend
@@ -139,7 +142,6 @@
             Backend
         </label>
         </div>
-        </form>
 
         <fieldset>
             <legend>Favorite Technologies</legend>
@@ -164,12 +166,12 @@
         <textarea placeholder="Something else about you..."></textarea>
 
         <input class="r-button" type="submit" value="registration">
-            </div>
         </form>
 
         </div> 
         </div>
     </section>
+    
     <footer class="footer">
         <span>Copyright © 2023. All rights reserved.</span> 
     </footer>
